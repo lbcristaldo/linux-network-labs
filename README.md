@@ -165,14 +165,6 @@ Estos labs están inspirados en y complementan:
 - [Understanding Linux Network Internals](https://www.oreilly.com/library/view/understanding-linux-network/0596002556/) - Christian Benvenuti
 - [Linux Kernel Networking](https://www.kernel.org/doc/html/latest/networking/) - Documentación oficial
 
-**;)) Agregá a tu CV:**
-```
-- Implementación desde cero de componentes de networking cloud-native:
-  network namespaces, veth pairs, bridges Linux, routing, VXLAN overlays
-- Deep understanding de cómo Kubernetes y Docker implementan container networking
-- Debugging de problemas de red a nivel de kernel con tcpdump, iptables, y herramientas de iproute2
-```
-
 ## 📄 Licencia
 
 MIT License - Sentite libre de usar este material para aprender, enseñar, o como base para tus propios proyectos.
